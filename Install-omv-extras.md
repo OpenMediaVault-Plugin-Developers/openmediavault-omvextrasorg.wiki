@@ -18,17 +18,20 @@
 
 ### FROM COMMAND LINE AS ROOT
 
-For **OMV 2.x (stoneburner)**
+**OMV 2.x (stoneburner)**
+
 `wget http://omv-extras.org/openmediavault-omvextrasorg_latest_all.deb`
 `dpkg -i openmediavault-omvextrasorg_latest_all.deb`
 `apt-get update`
  
-For **OMV 3.x (erasmus)**
+**OMV 3.x (erasmus)**
+
 `wget http://omv-extras.org/openmediavault-omvextrasorg_latest_all3.deb`
 `dpkg -i openmediavault-omvextrasorg_latest_all3.deb`
 `apt-get update`
  
-For **OMV 4.x (arrakis)**
+**OMV 4.x (arrakis)**
+
 `wget http://omv-extras.org/openmediavault-omvextrasorg_latest_all4.deb`
 `dpkg -i openmediavault-omvextrasorg_latest_all4.deb`
 `apt-get update`
